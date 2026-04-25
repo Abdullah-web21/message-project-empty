@@ -1,0 +1,516 @@
+<script>
+  if(localStorage.getItem("loggedIn") !== "true"){
+    window.location.href = "login.html";
+  }
+</script>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Massage Stone Wellness</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Philosopher:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="top-bar">
+      <div class="header-container">
+        <div class="top-left">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>18603 WEDGE PKWY RENO, NV 89511 UNITED STATES</span>
+        </div>
+        <div class="top-right">
+          <div class="contact-item">
+            <i class="fa-regular fa-envelope"></i>
+            <a href="mailto:booking@massagestonewellness.co"
+              >BOOKING@MASSAGESTONEWELLNESS.CO</a
+            >
+          </div>
+          
+          <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:7756889938">(775) 688 9938</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="main-nav">
+      <div class="header-container">
+        <div class="logo-box">
+          <a href="#" class="logo-link">
+            <h1 class="logo-text">MASSAGE STONE WELLNESS</h1>
+          </a>
+        </div>
+
+        <ul class="nav-links">
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li>
+            <a href="#">Services <i class="fa-solid fa-chevron-down"></i></a>
+          </li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Gallery</a></li>
+          <li><a href="#">Blogs</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+
+        <div class="button-box">
+          <a href="#" class="btn-appointment">Book Appointment</a>
+        </div>
+      </div>
+    </nav>
+    <section class="hero-section">
+      <div class="hero-container">
+        <div class="content-box">
+          <h1 class="hero-title">Where Tension Melts, And Calm Begins</h1>
+
+          <p class="hero-desc">
+            When sleep feels light, and stress feels heavy, our massage helps
+            shift the balance back to where it should be.
+          </p>
+
+          <div class="hero-btns">
+            <a href="#" class="btn-book">Book Now</a>
+            <a href="#" class="btn-contact">Contact US</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features-section">
+      <div class="features-header">
+        <span class="sub-heading">WELCOME TO MASSAGE STONE WELLNESS</span>
+        <h2 class="main-heading">Best Leading Massage Specialist In Reno NV</h2>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="icon-box">
+            <img src="image.png" alt="Move Without Strain" />
+          </div>
+          <h3>Move Without Strain</h3>
+          <p>
+            Massage helps your joints feel smoother and muscles feel lighter
+            during movements.
+          </p>
+          <a href="#" class="btn-learn">Learn more</a>
+        </div>
+
+        <div class="feature-card border-sides">
+          <div class="icon-box">
+            <img src="image.png" alt="Every Sitting Counts" />
+          </div>
+          <h3>Every Sitting Counts</h3>
+          <p>
+            Each massage works on long-term relief, not just a moment of short
+            escape.
+          </p>
+          <a href="#" class="btn-learn">Learn more</a>
+        </div>
+
+        <div class="feature-card">
+          <div class="icon-box">
+            <img src="image.png" alt="Deep Stress Reset" />
+          </div>
+          <h3>Deep Stress Reset</h3>
+          <p>
+            Massage resets your nervous system, calming your body after days of
+            tension.
+          </p>
+          <a href="#" class="btn-learn">Learn more</a>
+        </div>
+      </div>
+    </section>
+    <section class="services-slider-section">
+      <div class="slider-header">
+        <span class="slider-sub">MASSAGE STONE WELLNESS</span>
+        <h2 class="slider-title">
+          Where Effort Meets Real Muscle Understanding
+        </h2>
+      </div>
+
+      <div class="slider-container">
+        <div class="slider-track">
+          <div
+            class="service-card"
+            style="
+              background-image: url(&quot;Trigger-Point-Massage-1.jpg&quot;);
+            "
+          >
+            <div class="card-overlay">
+              <img src="download.svg" class="service-icon" alt="icon" />
+              <h3>TRIGGER POINT MASSAGE THERAPY</h3>
+              <p>Tight knots can feel like a pebble under.</p>
+            </div>
+          </div>
+          <div
+            class="service-card"
+            style="background-image: url(&quot;Deep-Tissue-massage-3.jpg&quot;)"
+          >
+            <div class="card-overlay">
+              <img src="download.svg" class="service-icon" alt="icon" />
+              <h3>DEEP TISSUE MASSAGE</h3>
+              <p>There's a solid explanation for why your muscles.</p>
+            </div>
+          </div>
+          <div
+            class="service-card"
+            style="background-image: url(&quot;Foot-Massage-2.jpg&quot;)"
+          >
+            <div class="card-overlay">
+              <img src="download.svg" class="service-icon" alt="icon" />
+              <h3>FOOT MASSAGE</h3>
+              <p>Long hours standing, walking on hard floors.</p>
+            </div>
+          </div>
+          <div
+            class="service-card"
+            style="
+              background-image: url(&quot;Lymphatic-Drainage-Massage-2.jpg&quot;);
+            "
+          >
+            <div class="card-overlay">
+              <img src="download.svg" class="service-icon" alt="icon" />
+              <h3>Lymphatic Drainage Massage</h3>
+              <p>Some days your body feels</p>
+            </div>
+          </div>
+          <div
+            class="service-card"
+            style="
+              background-image: url(&quot;Thai-Massage-Services-2.jpg&quot;);
+            "
+          >
+            <div class="card-overlay">
+              <img src="download.svg" class="service-icon" alt="icon" />
+              <h3>Thai Massage Service</h3>
+              <p>
+                Massage Stone Wellness offers Thai massage services in Reno, NV
+              </p>
+            </div>
+          </div>
+          <div
+            class="service-card"
+            style="
+              background-image: url(&quot;Trigger-Point-Massage-1.jpg&quot;);
+            "
+          >
+            <div class="card-overlay">
+              <img src="download.svg" class="service-icon" alt="icon" />
+              <h3>TRIGGER POINT MASSAGE THERAPY</h3>
+              <p>Tight knots can feel like a pebble under.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="philosophy-section">
+      <div class="container">
+        <div class="gallery-grid">
+          <img src="Less-Talk-More-Healing.jpg" alt="Massage Center Gallery" />
+        </div>
+
+        <div class="philosophy-content">
+          <span class="sub-title">OUR PHILOSOPHY</span>
+          <h2 class="main-heading">Less Talk, More Healing</h2>
+          <p class="desc-text">
+            Our Best Leading Massage Specialist in Reno NV on honest care,
+            steady hands, and respect for how bodies truly feel. Every session
+            focuses on easing daily strain, restoring movement, and helping
+            muscles let go safely. We value listening, consistency, and creating
+            space where comfort grows naturally over time with calm, patient,
+            thoughtful touch always.
+          </p>
+          <a href="#" class="btn-appointment">Book Appointment</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-section">
+      <div class="stats-container">
+        <div class="stat-item">
+          <div class="stat-number">
+            <span class="counter" data-target="97">0</span>%
+          </div>
+          <div class="stat-label">FEEL RELIEF</div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="stat-item">
+          <div class="stat-number">
+            <span class="counter" data-target="4.9">0</span>+
+          </div>
+          <div class="stat-label">STAR RATING</div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="stat-item">
+          <div class="stat-number">
+            <span class="counter" data-target="1200">0</span>+
+          </div>
+          <div class="stat-label">SESSIONS YEARLY</div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="stat-item">
+          <div class="stat-number">
+            <span class="counter" data-target="90">0</span>%
+          </div>
+          <div class="stat-label">LESS TENSION</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonial-section">
+      <div class="testimonial-header">
+        <span class="sub-title">OUR TESTIMONIALS</span>
+        <h2 class="main-title">Every Word Earned On The Table</h2>
+      </div>
+
+      <div class="testimonial-slider">
+        <div class="testimonial-track">
+          <div class="testimonial-card">
+            <img src="02-ch.jpg" class="card-img" alt="Treatment" />
+            <div class="card-content">
+              <div class="stars">★★★★★</div>
+              <p>
+                I couldn’t sleep through the night without waking up to stretch
+                my legs. One session at Massage Stone Wellness, and I finally
+                got real rest.
+              </p>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <img src="03-2.jpg" class="card-img" alt="Treatment" />
+            <div class="card-content">
+              <div class="stars">★★★★★</div>
+              <p>
+                After my accident, my shoulder would lock up every time I drove
+                more than 20 minutes. Their deep tissue massage helped me drive
+                without pain again.
+              </p>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <img src="04-ch.jpg" class="card-img" alt="Treatment" />
+            <div class="card-content">
+              <div class="stars">★★★★★</div>
+              <p>
+                Years of clenching my jaw during meetings left me with nonstop
+                tension headaches. The scalp massage at Massage Stone Wellness
+                made them stop for the first time.
+              </p>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <img src="01-ch.jpg" class="card-img" alt="Treatment" />
+            <div class="card-content">
+              <div class="stars">★★★★★</div>
+              <p>
+                After chemo, my body felt drained and swollen. The lymphatic
+                drainage massage at Massage Stone Wellness gave me a kind of
+                comfort I hadn’t felt in a long time.
+              </p>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <img src="03-2.jpg" class="card-img" alt="Treatment" />
+            <div class="card-content">
+              <div class="stars">★★★★★</div>
+              <p>
+                I’ve been to many spas in Reno, but the technique used here for
+                trigger point therapy is unmatched. Highly recommend!
+              </p>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <img src="02-ch.jpg" class="card-img" alt="Treatment" />
+            <div class="card-content">
+              <div class="stars">★★★★★</div>
+              <p>
+                I couldn’t sleep through the night without waking up to stretch
+                my legs. One session at Massage Stone Wellness, and I finally
+                got real rest.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="back-limits-section">
+      <div class="container">
+        <div class="content-header">
+          <h2 class="section-title">
+            Because Your Back <br />
+            Has Limits
+          </h2>
+          <p class="section-desc">
+            Sleeping wrong, long drives, and rushed mornings leave the lower
+            back tight before the day begins. Targeted massage eases deep knots,
+            softens overworked muscles, and brings steady support so bending,
+            standing, and sitting feel natural again without bracing yourself
+            through daily tasks at home. Get
+            Best Leading Massage Specialist in Reno NV.
+          </p>
+        </div>
+
+        <div class="image-wrapper">
+          <img
+            src="header-3.jpg"
+            alt="Back Massage Treatment"
+            class="limit-img"
+          />
+        </div>
+      </div>
+    </section>
+
+
+    <section class="faq-section">
+    <div class="faq-container">
+        <div class="faq-titles">
+            <span class="faq-sub">FAQS</span>
+            <h2 class="faq-main">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-accordion">
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <h3>Why Do I Feel Sore After A Massage?</h3>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="accordion-content">
+                    <p>Soreness can happen after deeper work. Muscles react as they release tight areas. This usually fades within a day or two.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <h3>Can Massage Help Arm Tingling From Desk Work?</h3>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="accordion-content">
+                    <p>Yes, targeted massage can release the pressure on nerves caused by tight muscles in the neck and shoulders.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <h3>Can Massage Help With Tightness In The Chest Or Stomach?</h3>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="accordion-content">
+                    <p>Absolutely. Diaphragm and pectoral releases can significantly help with breathing and overall core comfort.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <div class="accordion-header">
+                    <h3>Is Massage Safe After An Old Ankle Injury?</h3>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <div class="accordion-content">
+                    <p>In most cases, yes. It helps break up old scar tissue and improves blood flow to the joint.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="blog-section">
+    <div class="blog-header">
+        <span class="blog-sub">WELLNESS BLOG</span>
+        <h2 class="blog-title">Quiet Moments Worth Reading About</h2>
+    </div>
+
+    <div class="blog-grid">
+        <div class="blog-card">
+            <div class="blog-img-container">
+                <img src="blog1.jpg" alt="Back Pressure Points">
+                <span class="blog-badge">Massage Stone Wellness</span>
+            </div>
+            <div class="blog-info">
+                <h3>When Your Back Feels 80, But You’re 35: How Pressure Points Reset The Clock</h3>
+                <a href="#" class="btn-read-more">Read More</a>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <div class="blog-img-container">
+                <img src="blog2.jpg" alt="Modern Muscle Tension">
+                <span class="blog-badge">Massage Stone Wellness</span>
+            </div>
+            <div class="blog-info">
+                <h3>Sitting, Clenching, Repeating: How Modern Life Wrecks Your Muscles</h3>
+                <a href="#" class="btn-read-more">Read More</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="view-more-container">
+        <a href="#" class="btn-view-all">View More Posts</a>
+    </div>
+</section>
+<button onclick="logout()">Logout</button>
+
+<script>
+function logout(){
+  localStorage.removeItem("loggedIn");
+  window.location.href = "login.html";
+}
+</script>
+  </body>
+  <script>
+    const counters = document.querySelectorAll(".counter");
+    const speed = 200; // Animation speed adjust karein
+
+    counters.forEach((counter) => {
+      const updateCount = () => {
+        const target = +counter.getAttribute("data-target");
+        const count = +counter.innerText;
+        const inc = target / speed;
+
+        if (count < target) {
+          // Decimal handling for 4.9
+          if (target % 1 !== 0) {
+            counter.innerText = (count + inc).toFixed(1);
+          } else {
+            counter.innerText = Math.ceil(count + inc);
+          }
+          setTimeout(updateCount, 10);
+        } else {
+          counter.innerText = target.toLocaleString();
+        }
+      };
+      updateCount();
+    });
+
+
+    document.querySelectorAll('.accordion-header').forEach(header => {
+    header.addEventListener('click', () => {
+        const item = header.parentElement;
+        
+        // Kisi aur item ko close karne ke liye (Optional)
+        document.querySelectorAll('.accordion-item').forEach(otherItem => {
+            if (otherItem !== item) {
+                otherItem.classList.remove('active');
+            }
+        });
+
+        // Toggle active class
+        item.classList.toggle('active');
+    });
+});
+  </script>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #e0f2f1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .box {
+      background: white;
+      padding: 30px;
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #14b1ab;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h2>Login</h2>
+  <input type="text" id="user" placeholder="Username">
+  <input type="password" id="pass" placeholder="Password">
+  <button onclick="login()">Login</button>
+</div>
+
+<script>
+// function login(){
+//   let u = document.getElementById("user").value;
+//   let p = document.getElementById("pass").value;
+
+//   if(u === "admin" && p === "1234"){
+//     localStorage.setItem("loggedIn", "true");
+//     window.location.href = "index.html";
+//   } else {
+//     alert("Invalid login!");
+//   }
+// }
+
+function login(){
+  let u = document.getElementById("user").value.trim();
+  let p = document.getElementById("pass").value.trim();
+
+  let savedUser = localStorage.getItem("user");
+  let savedPass = localStorage.getItem("pass");
+
+  console.log("Saved:", savedUser, savedPass);
+  console.log("Entered:", u, p);
+
+  if(u === savedUser && p === savedPass){
+    localStorage.setItem("loggedIn", "true");
+    window.location.href = "index.html";
+  } else {
+    alert("Invalid username or password!");
+  }
+}
+
+</script>
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+
+<script>
+  const supabaseUrl = "https://hxnchxznczkfmjsjuzxq.supabase.co";
+  const supabaseKey = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imh4bmNoeHpuY3prZm1qc2p1enhxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzcxMzgzMjUsImV4cCI6MjA5MjcxNDMyNX0.CDJ5F0t0sP7wVvO2pmI-wUkvGNe1JgYN0y0ETjRPsIg";
+
+  const supabase = supabase.createClient(supabaseUrl, supabaseKey);
+</script>
+</html>

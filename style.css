@@ -1,0 +1,1243 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Container jo poori width cover karega with slight padding */
+.header-container {
+    width: 100%;
+    max-width: 100%; /* Sides ki extra spacing khatam karne ke liye */
+    padding: 0 40px; /* Zarurat ke mutabiq adjust karein */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+/* --- Top Bar (37px) --- */
+.top-bar {
+    background-color: #fcf8f4; 
+    height: 37px;
+    border-bottom: 1px solid #f0ece8;
+}
+
+.top-left {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    color: #000;
+    display: flex;
+    align-items: center;
+}
+
+.top-left i {
+    font-size: 14px;
+    width: 14px;
+    height: 14px;
+    margin-right: 8px;
+}
+
+.top-right {
+    display: flex;
+    gap: 30px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.contact-item i {
+    font-size: 14px;
+    width: 14px;
+}
+
+.contact-item a {
+    text-decoration: none;
+    color: #000;
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* --- Main Nav Bar (90px) --- */
+.main-nav {
+    height: 90px;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+}
+
+.logo-box {
+    width: 155px;
+}
+
+.logo-link {
+    text-decoration: none;
+}
+
+.logo-text {
+    font-family: 'Philosopher', sans-serif;
+    font-size: 20px;
+    line-height: 25px;
+    font-weight: 500;
+    color: #d18a5e;
+    text-transform: uppercase;
+    height: 47px;
+    width: 159px;
+}
+
+/* Middle Nav Links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #000;
+}
+
+.nav-links a.active {
+    color: #d18a5e;
+}
+
+.nav-links i {
+    font-size: 10px;
+    margin-left: 2px;
+}
+
+/* Right Button */
+.button-box {
+    width: 185px;
+}
+
+.btn-appointment {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 185px;
+    height: 49px;
+    border: 2px solid #000;
+    border-radius: 30px;
+    text-decoration: none;
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #000;
+    transition: 0.3s ease;
+}
+
+.btn-appointment:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+/* Section Wrapper */
+.hero-section {
+    width: 100%;
+    height: 591px; /* Total section height */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff; /* Outer background */
+    padding: 10px 0;
+}
+
+/* Background Image Container */
+.hero-container {
+    width: 1200px; /* Adjust based on your layout width */
+    height: 570px; /* Image height */
+    background: url("header-4.jpg") no-repeat center center;
+    background-size: cover;
+    border-radius: 30px; /* Image rounded corners */
+    display: flex;
+    align-items: center;
+    padding-left: 40px; /* Left spacing for the box */
+}
+
+/* White Floating Box */
+.content-box {
+    width: 630px;
+    height: 491px;
+    background: rgba(255, 255, 255, 0.85); /* Semi-transparent white */
+    backdrop-filter: blur(10px); /* Glass effect */
+    border-radius: 40px; /* Matches image border-radius */
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Heading Styling */
+.hero-title {
+    width: 473px;
+    height: 228px;
+    font-family: 'Philosopher', sans-serif;
+    font-size: 68px;
+    line-height: 76px;
+    font-weight: 400;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+}
+
+/* Description Styling */
+.hero-desc {
+    width: 470px;
+    height: 53px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 17px;
+    line-height: 26px; /* 256px mentioned was likely a typo, using 26px for readability */
+    font-weight: 400;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+/* Buttons Styling */
+.hero-btns {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-book, .btn-contact {
+    width: 144px;
+    height: 49px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    line-height: 21px;
+    font-weight: 500;
+    border-radius: 50px;
+    transition: 0.3s ease;
+}
+
+/* Orange/Gradient Button */
+.btn-book {
+    background: linear-gradient(90deg, #d3753b 0%, #d85c52 100%);
+    color: #fff;
+}
+
+/* White/Border Button */
+.btn-contact {
+    background: #fff;
+    color: #000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.btn-book:hover, .btn-contact:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* Section General Styles */
+.features-section {
+    padding: 100px 0;
+    background-color: #fff;
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header Styling */
+.features-header {
+    margin-bottom: 80px;
+}
+
+.sub-heading {
+    font-family: 'Philosopher', sans-serif;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 700;
+    color: #e27d3c; /* Orange shade from image */
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.main-heading {
+    font-family: 'Philosopher', sans-serif;
+    font-size: 54px;
+    line-height: 62px;
+    font-weight: 400;
+    color: #1a1a1a;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Grid and Cards Styling */
+.features-grid {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.feature-card {
+    width: 376px;
+    height: 391px;
+    padding: 30px 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between; /* Space maintain karne ke liye */
+}
+
+/* Vertical Lines/Borders */
+.border-sides {
+    border-left: 1px solid #e0e0e0;
+    border-right: 1px solid #e0e0e0;
+}
+
+/* Icon Styling */
+.icon-box {
+    width: 67px;
+    height: 47px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.icon-box img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Text inside cards */
+.feature-card h3 {
+    font-family: 'Philosopher', sans-serif;
+    font-size: 30px;
+    line-height: 38px;
+    font-weight: 400;
+    color: #1a1a1a;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 17px;
+    line-height: 26px;
+    font-weight: 400;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* Button Styling */
+.btn-learn {
+    width: 145px;
+    height: 52px;
+    border: 1px solid #1a1a1a;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 400; /* As per your 400 requirement */
+    color: #1a1a1a;
+    transition: all 0.3s ease;
+}
+
+.btn-learn:hover {
+    background-color: #1a1a1a;
+    color: #fff;
+}
+
+
+.services-slider-section {
+    width: 100%;
+    height: 1180px;
+    background-color: #f8f3ed; /* Light cream background */
+    padding: 100px 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.slider-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.slider-sub {
+    font-family: 'Philosopher', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+    color: #d18a5e;
+    letter-spacing: 1px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.slider-title {
+    font-family: 'Philosopher', sans-serif;
+    font-size: 54px;
+    font-weight: 400;
+    line-height: 62px;
+    color: #1a1a1a;
+    width: 668px;
+    height: 124px;
+    margin: 0 auto;
+}
+
+/* Slider Track */
+.slider-container {
+    width: 100%;
+    margin-top: 50px;
+}
+
+.slider-track {
+    display: flex;
+    gap: 30px;
+    width: calc(268px * 10 + 300px); /* Adjust based on card count */
+    animation: slideLeft 25s linear infinite;
+}
+
+.service-card {
+    flex-shrink: 0;
+    width: 268px;
+    height: 771px;
+    border-radius: 30px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Overlay for Text Visibility */
+.card-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0.7));
+    padding: 40px 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Center content vertically like SS */
+    color: #fff;
+}
+
+.service-icon {
+    width: 50px;
+    height: 44px;
+    margin-bottom: 20px;
+    filter: brightness(0) invert(1); /* Makes icon white */
+}
+
+.service-card h3 {
+    font-family: 'Philosopher', sans-serif;
+    font-size: 30px;
+    line-height: 38px;
+    font-weight: 400;
+    width: 134px; /* Exact width you asked */
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.service-card p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    opacity: 0.9;
+}
+
+/* Slide Animation */
+@keyframes slideLeft {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(calc(-268px * 5 - 150px)); }
+}
+
+/* Hover Effect to Pause */
+.slider-track:hover {
+    animation-play-state: paused;
+}
+
+.philosophy-section {
+    width: 100%;
+    height: 650px;
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    padding: 0 50px;
+    margin: 65px 0px 30px 0px;
+}
+
+.philosophy-section .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+/* Left Side Gallery Image */
+.gallery-grid {
+    width: 500px;
+    height: 540px;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Taki grid ki image exact fit ho jaye */
+}
+
+/* Right Side Content */
+.philosophy-content {
+    flex: 1;
+    max-width: 600px;
+}
+
+.sub-title {
+    display: block;
+    font-family: 'Philosopher', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+    color: #d18a5e;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.main-heading {
+    font-family: 'Philosopher', sans-serif;
+    font-size: 54px;
+    line-height: 62px;
+    font-weight: 400;
+    color: #1a1a1a;
+    margin-bottom: 25px;
+}
+
+.desc-text {
+    font-family: "DM Sans", sans-serif;
+    font-size: 17px;
+    line-height: 26px;
+    font-weight: 400;
+    color: #333;
+    margin-bottom: 35px;
+}
+
+/* Button Styling */
+.btn-appointment {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 191px;
+    height: 51px;
+    background: linear-gradient(90deg, #d3753b 0%, #d85c52 100%);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    line-height: 21px;
+    font-weight: 700;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.btn-appointment:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* Responsive adjust if needed */
+@media (max-width: 992px) {
+    .philosophy-section {
+        height: auto;
+        padding: 50px 20px;
+    }
+    .philosophy-section .container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .btn-appointment {
+        margin: 0 auto;
+    }
+}
+
+.stats-section {
+    width: 100%;
+    height: 127px;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ 
+}
+
+.stats-container {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.stat-item {
+    text-align: center;
+    flex: 1;
+}
+
+.stat-number {
+    font-family: 'Philosopher', sans-serif;
+    font-size: 68px;
+    line-height: 75px;
+    font-weight: 400;
+    color: rgb(216, 105, 49); /* Copper color from image */
+}
+
+.stat-label {
+    font-family: 'Philosopher', sans-serif;
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: 400;
+    color: rgb(216, 105, 49);
+    text-transform: uppercase;
+}
+
+/* Vertical Divider Lines */
+.divider {
+    width: 1px;
+    height: 80px;
+    background-color: #e0e0e0;
+}
+
+
+.testimonial-section {
+    padding: 80px 0;
+    background-color: #fff;
+    overflow: hidden;
+}
+
+.testimonial-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.testimonial-header .sub-title {
+    font-family: 'Philosopher', sans-serif;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 700;
+    color: #d18a5e;
+    letter-spacing: 1px;
+}
+
+.testimonial-header .main-title {
+    font-family: 'Philosopher', sans-serif;
+    font-size: 54px;
+    line-height: 62px;
+    font-weight: 400;
+    color: #1a1a1a;
+    margin-top: 10px;
+}
+
+/* Slider Logic */
+.testimonial-slider {
+    width: 100%;
+    position: relative;
+}
+
+.testimonial-track {
+    display: flex;
+    gap: 30px;
+    width: calc(322px * 10 + 300px); /* 5 cards + 5 duplicates + gaps */
+    animation: scrollLoop 30s linear infinite;
+}
+
+.testimonial-card {
+    width: 322px;
+    height: 459px;
+    background-color: #fdf8f4; /* Creamy background from SS */
+    border-radius: 25px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.card-img {
+    width: 322px;
+    height: 239px;
+    object-fit: cover;
+    border-radius: 25px 25px 0 0;
+}
+
+.card-content {
+    padding: 30px 25px;
+}
+
+.stars {
+    color: #e27d3c;
+    font-size: 16px; /* Each star 16px approx */
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.card-content p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 15px;
+    line-height: 24px;
+    font-weight: 300;
+    color: #333;
+}
+
+/* Animation */
+@keyframes scrollLoop {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(calc(-322px * 5 - 150px)); }
+}
+
+/* Stop on hover */
+.testimonial-track:hover {
+    animation-play-state: paused;
+}
+
+
+.back-limits-section {
+    width: 100%;
+    height: 664px;
+    padding: 0 40px; /* Sides padding */
+    margin-top: 80px; /* Margin top as requested */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fff;
+}
+
+.container {
+    max-width: 1200px;
+    width: 100%;
+}
+
+/* Text Content Row */
+.content-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 50px;
+    gap: 40px;
+}
+
+.section-title {
+    flex: 1;
+    font-family: 'Philosopher', sans-serif;
+    font-size: 54px;
+    line-height: 62px;
+    font-weight: 400;
+    color: #1a1a1a;
+}
+
+.section-desc {
+    flex: 1;
+    font-family: "DM Sans", sans-serif;
+    font-size: 17px;
+    line-height: 26px;
+    font-weight: 400;
+    color: #444;
+}
+
+.section-desc strong {
+    font-weight: 600;
+}
+
+/* Image Styling */
+.image-wrapper {
+    width: 1184px;
+    height: 434px;
+    margin: 0 auto;
+    border-radius: 40px; /* Curvy corners like image */
+    overflow: hidden;
+}
+
+.limit-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Responsive adjustment */
+@media (max-width: 1024px) {
+    .content-header {
+        flex-direction: column;
+    }
+    .image-wrapper {
+        width: 100%;
+        height: auto;
+    }
+    .back-limits-section {
+        height: auto;
+        padding-bottom: 50px;
+    }
+}
+
+
+.faq-section {
+    background-color: #f8f3ed; /* Cream background from SS */
+    height: 600px;
+    padding: 100px 0px;
+    display: flex;
+    justify-content: center;
+}
+
+.faq-container {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+        gap: 93px;
+
+}
+
+.faq-titles {
+    flex: 1;
+}
+
+.faq-sub {
+    font-family: 'Philosopher', sans-serif;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 700;
+    color: #d18a5e;
+    text-transform: uppercase;
+}
+
+.faq-main {
+    font-family: 'Philosopher', sans-serif;
+    font-size: 54px;
+    line-height: 62px;
+    font-weight: 400;
+    color: #1a1a1a;
+    margin-top: 15px;
+    width: 399px; /* Adjust as needed */
+}
+
+/* Accordion Styling */
+.faq-accordion {
+    width: 785px;
+}
+
+.accordion-item {
+    border-bottom: 1px solid #d1d1d1;
+    margin-bottom: 10px;
+}
+
+.accordion-header {
+    height: 70px; /* Adjusted to fit the 52px requirement roughly with spacing */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    padding: 10px 0;
+}
+
+.accordion-header h3 {
+    font-family: 'Philosopher', sans-serif;
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: 400;
+    color: #1a1a1a;
+}
+
+.accordion-header i {
+    font-size: 18px;
+    transition: transform 0.3s ease;
+}
+
+/* Open State */
+.accordion-item.active .accordion-header i {
+    transform: rotate(180deg);
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+}
+
+.accordion-item.active .accordion-content {
+    max-height: 200px; /* Enough height for the text */
+    padding-bottom: 20px;
+}
+
+.accordion-content p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 17px;
+    line-height: 26px;
+    font-weight: 400;
+    color: #444;
+}
+
+.blog-section {
+    padding: 100px 0;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.blog-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.blog-sub {
+    font-family: 'Philosopher', sans-serif;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 700;
+    color: #d18a5e;
+    text-transform: uppercase;
+    display: block;
+}
+
+.blog-title {
+    font-family: 'Philosopher', sans-serif;
+    font-size: 54px;
+    line-height: 62px;
+    font-weight: 400;
+    color: #1a1a1a;
+    width: 1016px;
+    height: 62px;
+    margin-top: 10px;
+}
+
+/* Blog Grid */
+.blog-grid {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.blog-card {
+    width: 590px;
+    height: 612px;
+    background-color: #fcf8f4; /* Light background like SS */
+    border-radius: 30px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-img-container {
+    width: 590px;
+    height: 334px;
+    position: relative;
+}
+
+.blog-img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Badge over image */
+.blog-badge {
+    position: absolute;
+    bottom: -20px; /* Thora sa image ke upar/neeche overlap */
+    left: 30px;
+    width: 234px;
+    height: 41px;
+    background: linear-gradient(90deg, #d3753b 0%, #d85c52 100%);
+    color: #fff;
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+}
+
+.blog-info {
+    padding: 45px 30px 30px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.blog-info h3 {
+    font-family: 'Philosopher', sans-serif;
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: 400;
+    color: #1a1a1a;
+}
+
+/* Read More Button */
+.btn-read-more {
+    width: 141px;
+    height: 52px;
+    border: 1px solid #1a1a1a;
+    border-radius: 50px;
+    text-decoration: none;
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 21px;
+    color: #1a1a1a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s ease;
+}
+
+.btn-read-more:hover {
+    background-color: #1a1a1a;
+    color: #fff;
+}
+
+/* View All Posts Button */
+.view-more-container {
+    margin-top: 50px;
+}
+
+.btn-view-all {
+    width: 174px;
+    height: 52px;
+    background: linear-gradient(90deg, #d3753b 0%, #d85c52 100%);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 21px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+}
+
+.btn-view-all:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(211, 117, 59, 0.3);
+}
+
+
+
+
+
+
+
+
+
+/* ============================= */
+/* 📱 Tablet (992px) */
+/* ============================= */
+@media (max-width: 992px) {
+
+    .header-container {
+        padding: 0 20px;
+    }
+
+    .nav-links {
+        position: static;
+        transform: none;
+        gap: 20px;
+    }
+
+    .hero-container {
+        width: 100%;
+        height: auto;
+        padding: 40px 20px;
+        border-radius: 20px;
+    }
+
+    .content-box {
+        width: 100%;
+        height: auto;
+        padding: 40px;
+    }
+
+    .hero-title {
+        width: 100%;
+        height: auto;
+        font-size: 42px;
+        line-height: 50px;
+    }
+
+    .hero-desc {
+        width: 100%;
+        height: auto;
+    }
+
+    .features-section {
+        padding: 60px 20px;
+    }
+
+    .features-grid {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .feature-card {
+        width: 100%;
+        height: auto;
+    }
+
+    .border-sides {
+        border: none;
+    }
+
+    .slider-title {
+        width: 100%;
+        height: auto;
+        font-size: 40px;
+    }
+
+    .services-slider-section {
+        height: auto;
+        padding: 80px 20px;
+    }
+
+    .philosophy-section .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .gallery-grid {
+        width: 100%;
+        height: 400px;
+    }
+
+    .philosophy-content {
+        max-width: 100%;
+    }
+}
+
+
+/* ============================= */
+/* 📱 Mobile (768px) */
+/* ============================= */
+@media (max-width: 768px) {
+
+    .top-bar {
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .top-right {
+        display: none;
+    }
+
+    .main-nav {
+        height: auto;
+        padding: 15px 0;
+    }
+
+    .header-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .button-box {
+        width: 100%;
+    }
+
+    .btn-appointment {
+        width: 100%;
+    }
+
+    .hero-section {
+        height: auto;
+        padding: 20px;
+    }
+
+    .content-box {
+        padding: 25px;
+        border-radius: 20px;
+    }
+
+    .hero-title {
+        font-size: 32px;
+        line-height: 40px;
+    }
+
+    .hero-btns {
+        flex-direction: column;
+    }
+
+    .btn-book,
+    .btn-contact {
+        width: 100%;
+    }
+
+    .main-heading {
+        font-size: 32px;
+        line-height: 40px;
+    }
+
+    .feature-card h3 {
+        font-size: 24px;
+    }
+
+    .slider-track {
+        animation: none; /* mobile pe animation band */
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .service-card {
+        width: 100%;
+        height: 400px;
+    }
+
+    .philosophy-section {
+        padding: 40px 20px;
+    }
+
+    .gallery-grid {
+        height: 300px;
+    }
+}
+
+
+/* ============================= */
+/* 📱 Small Mobile (480px) */
+/* ============================= */
+@media (max-width: 480px) {
+
+    .hero-title {
+        font-size: 26px;
+        line-height: 34px;
+    }
+
+    .main-heading {
+        font-size: 26px;
+        line-height: 34px;
+    }
+
+    .slider-title {
+        font-size: 26px;
+        line-height: 34px;
+    }
+
+    .feature-card {
+        padding: 20px;
+    }
+}

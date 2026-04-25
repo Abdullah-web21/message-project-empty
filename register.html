@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register</title>
+  <style>
+    body{
+      font-family: Arial;
+      background:#e0f2f1;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+    }
+    .box{
+      background:#fff;
+      padding:25px;
+      width:300px;
+      border-radius:10px;
+    }
+    input{
+      width:100%;
+      padding:10px;
+      margin:10px 0;
+    }
+    button{
+      width:100%;
+      padding:10px;
+      background:#14b1ab;
+      color:#fff;
+      border:none;
+      cursor:pointer;
+    }
+    a{ display:block; margin-top:10px; text-align:center; }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h2>Register</h2>
+
+  <input type="text" id="user" placeholder="Username">
+  <input type="password" id="pass" placeholder="Password">
+
+  <button onclick="register()">Register</button>
+
+  <a href="login.html">Already have account? Login</a>
+</div>
+<script>
+function register(){
+  let u = document.getElementById("user").value.trim();
+  let p = document.getElementById("pass").value.trim();
+
+  if(u === "" || p === ""){
+    alert("Fill all fields");
+    return;
+  }
+
+  localStorage.setItem("user", u);
+  localStorage.setItem("pass", p);
+
+  alert("Registered Successfully!");
+  window.location.href = "login.html";
+}
+</script>
+<!-- <script>
+function register(){
+  let u = document.getElementById("user").value;
+  let p = document.getElementById("pass").value;
+
+  if(u === "" || p === ""){
+    alert("Fill all fields");
+    return;
+  }
+
+  localStorage.setItem("user", u);
+  localStorage.setItem("pass", p);
+
+  alert("Registered Successfully!");
+  window.location.href = "login.html";
+}
+</script> -->
+
+</body>
+</html>
